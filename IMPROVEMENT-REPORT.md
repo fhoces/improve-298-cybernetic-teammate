@@ -13,7 +13,7 @@
 
 ## 1. Summary
 In a field experiment with 791 Procter and Gamble professionals, an individual working with AI produced solutions
-0.37 standard deviations better than an individual without AI, about as good as a two-person team without AI (Table 2,
+0.37 standard deviations better than an individual without AI, against 0.25 for a two-person team without AI (Table 2,
 column 1). The authors published no code, and the data are the company's. This repository adds Python code, written
 from the article, that would produce Table 2 from the experiment's data; it raises the census score from 3 to 4 of 7,
 because code now exists, while the result itself still cannot be re-run without the data.
