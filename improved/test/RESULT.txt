@@ -1,0 +1,16 @@
+Execution test on MADE UP files (FOR EXECUTION ONLY). No number from them is recorded.
+
+1. the three scripts finish (default switch): passed
+1b. scripts 02 and 03 finish with --standardize rating: passed
+2. solution count follows the sample rules (one per individual, one per team, nonrandomized out): passed
+2b. no nonrandomized participant's solution is in the sample: passed
+2c. team controls equal the two members' average: passed
+3. control group's standardized mean is 0 and SD is 1 (default): passed
+3b. Table 2 file has Table 2's rows and the same observations in all three models: passed
+3c. the table files of a made-up run carry the MADE UP mark: passed
+3d. column 1 constant is 0 under the default switch: passed
+4. planted effects inside their 95 percent intervals, models 1 to 3 (fixed seed): passed
+4b. planted effects inside their 95 percent intervals under --standardize rating (fixed seed): passed
+5. a team with one member stops script 01 with a message: passed
+5b. --wild-bootstrap stops with a message (no package installed): passed
+6. coverage of the 95 percent intervals over 400 made-up draws (model 1) lies in 0.92 to 0.98 for each treatment: passed
