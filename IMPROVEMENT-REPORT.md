@@ -5,8 +5,8 @@
 | Study | The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork |
 | Authors | Fabrizio Dell'Acqua, Charles Ayoubi, Hila Lifshitz, Raffaella Sadun, Ethan Mollick, Lilach Mollick, Yi Han, Jeff Goldman, Hari Nair, Stew Taub and Karim R. Lakhani, 2026 |
 | Version used | Organization Science 37(4):1217-1242, 2026 (https://doi.org/10.1287/orsc.2025.20702); the census scored the working paper, whose Table 2 prints the same values |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan and code), under the census project's improvement protocol |
 | Cost | 8.45 dollars at list prices (search and plan 5.06, code 3.39) |
@@ -15,7 +15,7 @@
 In a field experiment with 791 Procter and Gamble professionals, an individual working with AI produced solutions
 0.37 standard deviations better than an individual without AI, against 0.25 for a two-person team without AI (Table 2,
 column 1). The authors published no code, and the data are the company's. This repository adds Python code, written
-from the article, that would produce Table 2 from the experiment's data; it raises the census score from 3 to 4 of 7,
+from the article, that would produce Table 2 from the experiment's data; it raises the census score from 2 to 3 of 6,
 because code now exists, while the result itself still cannot be re-run without the data.
 
 ## 2. What the authors published
